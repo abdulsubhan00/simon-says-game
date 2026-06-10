@@ -1,0 +1,32 @@
+body{
+    text-align: center;
+}
+.ob{
+    display: flex;
+    justify-content: center;
+}
+.box{
+    height: 200px;
+    width: 200px;
+    margin: 2rem;
+    border: solid 15px black;
+    border-radius: 20%;
+}
+.red{
+    background-color: red;
+}
+.yellow{
+    background-color: yellow;
+}
+.purple{
+    background-color: purple;
+}
+.green{
+    background-color: lightseagreen;
+}
+.flash{
+    background-color: white;
+}
+.userflash{
+    background-color: hotpink;
+}
